@@ -15,7 +15,7 @@ This is a guide to install this plugin on Blender. The minimum version required 
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/03_ClickInstallFromFile.jpg|alt=Install From File]]
 
 ## Select the zip file from the location where it was downloaded to
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/04_SelectZip.jpg|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/04_SelectZip.jpg]]
 
 ## Select the file and click Install from File button
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/05_ClickInstallFromFile|alt=Install From File]]
