@@ -21,7 +21,7 @@ This is a guide to install this plugin on Blender. The minimum version required 
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/05_ClickInstallFromFile.jpg]]
 
 ## Save the User settings
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/06_SaveUserSettings]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/06_SaveUserSettings.jpg]]
 
 ## Click the User tab, and enable the plugin
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/07_EnablePlugin]]
