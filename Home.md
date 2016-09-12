@@ -9,28 +9,28 @@ This is a guide to install this plugin on Blender. The minimum version required 
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/01_OpenBlender.jpg|alt=OpenBlender]]
 
 ## Open User preferences
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/02_ClickUserPreferences.jpg|alt=User Preferences]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/02_ClickUserPreferences.jpg|alt=UserPreferences]]
 
 ## Click Install From File
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/03_ClickInstallFromFile.jpg|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/03_ClickInstallFromFile.jpg|alt=InstallFromFile]]
 
 ## Select the zip file from the location where it was downloaded to
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/04_SelectZip.jpg]]
 
 ## Select the file and click Install from File button
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/05_ClickInstallFromFile|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/05_ClickInstallFromFile|alt=InstallFromFile]]
 
 ## Save the User settings
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/06_SaveUserSettings|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/06_SaveUserSettings|alt=InstallFromFile]]
 
 ## Click the User tab, and enable the plugin
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/07_EnablePlugin|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/07_EnablePlugin|alt=InstallFromFile]]
 
 ## Enabling can be done by clicking the checkbox next to the plugin
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/08_EnablePlugin|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/08_EnablePlugin|alt=InstallFromFile]]
 
 ## You will see the plugin now enabled
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/09_PluginEnabled|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/09_PluginEnabled|alt=InstallFromFile]]
 
 ## Save User settings again
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/10_SaveUserSettings|alt=Install From File]]
