@@ -51,26 +51,22 @@ This is a guide to install this plugin on Blender. The minimum version required 
 
 ## Add the Triangulate Modifier, and select the Triangulate option
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/15_AddModifiers.jpg|alt=Install From File]]
-
-## Add the Triangulate Modifier, and select the Triangulate option
 [[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/16_AddTriangulateModifier.jpg|alt=Install From File]]
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/17_ApplyTriangulateModifier.jpg|alt=Install From File]]
 
 ## Now its time to apply that Modifier
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/18_SelectGeodesicsTab.jpg|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/17_ApplyTriangulateModifier.jpg|alt=Install From File]]
 
 ## Let us now test the Geodesic paths, Select the Geodesic tab on the screen as shown,
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/19_ClickChenHanGeodesics.jpg|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/18_SelectGeodesicsTab.jpg|alt=Install From File]]
 
 ## Select the Chenhan Geodesics button
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/20_ClickSeedPoint.jpg|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/19_ClickChenHanGeodesics.jpg|alt=Install From File]]
 
 ## Click to add a seed point
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/21_MoveMouseForPath.jpg|alt=Install From File]]
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/20_ClickSeedPoint.jpg|alt=Install From File]]
 
 ## Move the mouse over the mesh to see the path from the seed
-[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/06_SaveUserSettings.jpg|alt=Install From File]]
-
+[[https://github.com/aalavandhaann/ch_bl_geodesics/blob/master/docs/21_MoveMouseForPath.jpg|alt=Install From File]]
 
 
 
